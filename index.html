@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הספר שלי</title>
+<link rel="stylesheet" href="style.css">
+<style id="pageSize"></style>
+</head>
+<body>
+<header class="bar">
+  <strong>📖 הספר שלי</strong>
+  <label>גודל
+    <select id="size"><option value="A5">A5</option><option value="A4">A4</option></select>
+  </label>
+  <button id="print" class="primary">🖨️ הדפסה / PDF</button>
+  <button id="export">⬇️ גיבוי</button>
+  <label class="btn">⬆️ שחזור<input type="file" id="import" accept=".json" hidden></label>
+  <button id="reset">ספר חדש</button>
+  <span id="status" role="status"></span>
+</header>
+<main>
+  <section id="editor">
+    <fieldset>
+      <legend>כריכה</legend>
+      <input id="title" placeholder="שם הספר">
+      <input id="author" placeholder="שם הכותב/ת">
+      <label class="btn">תמונת כריכה<input type="file" id="coverImg" accept="image/*" hidden></label>
+      <button id="coverClear">הסרת תמונה</button>
+    </fieldset>
+    <div id="pages"></div>
+    <button id="addPage" class="primary">+ עמוד חדש</button>
+  </section>
+  <section id="book" aria-label="תצוגה מקדימה"></section>
+</main>
+<script src="layout.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
